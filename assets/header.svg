@@ -1,25 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
   <defs>
-    <radialGradient id="bg" cx="0.5" cy="0.5" r="0.75">
-      <stop offset="0" stop-color="#1a0638"/><stop offset="0.6" stop-color="#0a0216"/><stop offset="1" stop-color="#030008"/>
-    </radialGradient>
-    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#6d3fd6"/><stop offset="0.5" stop-color="#b78cff"/><stop offset="1" stop-color="#e3d0ff"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#07020f"/><stop offset="0.5" stop-color="#1a0638"/><stop offset="1" stop-color="#07020f"/>
     </linearGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fff" stop-opacity="0.18"/><stop offset="1" stop-color="#fff" stop-opacity="0.04"/>
-    </linearGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
-    <clipPath id="r"><rect width="900" height="240" rx="28"/></clipPath>
   </defs>
-  <g clip-path="url(#r)">
-    <rect width="900" height="240" fill="url(#bg)"/>
-    <ellipse cx="450" cy="120" rx="170" ry="50" fill="#7c3aed" opacity="0.3" filter="url(#glow)"/>
-    <g transform="rotate(-8 450 120)">
-      <ellipse cx="450" cy="120" rx="380" ry="52" fill="none" stroke="url(#ring)" stroke-width="4"/>
-      <ellipse cx="450" cy="119" rx="380" ry="52" fill="none" stroke="#fff" stroke-opacity="0.4" stroke-width="1"/>
-    </g>
-    <rect x="335" y="99" width="230" height="42" rx="21" fill="url(#glass)" stroke="#fff" stroke-opacity="0.35"/>
-    <text x="450" y="126" text-anchor="middle" font-size="18" fill="#f1e6ff" letter-spacing="4">ESTER SANTANA</text>
-  </g>
+  <rect width="900" height="110" rx="22" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="899" height="109" rx="21.5" fill="none" stroke="#fff" stroke-opacity="0.12"/>
+  <text x="450" y="63" text-anchor="middle" font-size="20" fill="#e9dcff" letter-spacing="6">ESTER SANTANA</text>
 </svg>
