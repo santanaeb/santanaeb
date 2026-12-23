@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Ester Santana" width="680"/>
+<img src="assets/header.svg" alt="Ester Santana - Dados, IA e Fullstack" width="680"/>
 
 <a href="https://www.linkedin.com/in/esterbezsantana/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="32"/></a>
 &nbsp;
